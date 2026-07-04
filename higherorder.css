@@ -1,0 +1,58 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGkWyrzWSPfl_VaUtvLiMJm1V05uItlfQIaShZ0cSDZV1Nx8KhN8EQmdip&s=10");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+
+    width:700px;
+    background:rgba(255,255,255,.9);
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+
+}
+
+button{
+
+    padding:12px 25px;
+    background:#0066cc;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#004999;
+
+}
+
+#output{
+
+    margin-top:20px;
+    text-align:left;
+    line-height:2;
+
+}
